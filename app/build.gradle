@@ -1,0 +1,49 @@
+plugins {
+    id 'com.android.application'
+    id 'com.chaquo.python'
+}
+
+android {
+    namespace 'com.vodu.moviebox'
+    compileSdk 34
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    defaultConfig {
+        applicationId 'com.vodu.moviebox'
+        minSdk 24
+        targetSdk 34
+        versionCode 46
+        versionName '46'
+        ndk {
+            abiFilters "arm64-v8a", "armeabi-v7a"
+        }
+    }
+
+    signingConfigs {
+        debug {
+            storeFile file('novifilm.jks')
+            storePassword 'novifilm123'
+            keyAlias 'novifilm'
+            keyPassword 'novifilm123'
+        }
+    }
+
+    lint {
+        abortOnError false
+        checkReleaseBuilds false
+    }
+}
+
+dependencies {
+    implementation 'androidx.work:work-runtime:2.9.0'
+}
+
+chaquopy {
+    defaultConfig {
+        version = "3.11"
+    }
+}
