@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T20:41:30.236Z",
+  "updatedAt": "2026-12-09T20:44:38.198Z",
   "announcement": {
     "id": "1796848890236",
     "text": "حسون العب بي"
   },
-  "disabled": true,
+  "disabled": false,
   "disabledMessage": "ايقاف"
 }
