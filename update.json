@@ -1,9 +1,9 @@
 {
-  "updatedAt": "2026-12-09T22:35:45.429Z",
+  "updatedAt": "2026-12-09T22:40:51.823Z",
   "announcement": {
     "id": "1796855676410",
     "text": "هلو"
   },
-  "disabled": true,
+  "disabled": false,
   "disabledMessage": "ايقاف"
 }
