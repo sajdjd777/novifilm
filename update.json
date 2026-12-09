@@ -1,8 +1,9 @@
 {
-  "updatedAt": "2026-12-09T20:20:43.198Z",
+  "updatedAt": "2026-12-09T20:25:17.024Z",
   "announcement": {
     "id": "1796847415116",
     "text": "حسوني 👀👀👀"
   },
-  "disabled": false
+  "disabled": true,
+  "disabledMessage": "التطبيق متوقف مؤقتاً."
 }
