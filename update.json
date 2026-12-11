@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T01:17:35.164Z",
+  "updatedAt": "2026-12-11T01:18:46.282Z",
   "announcement": {
     "id": "1796951784038",
     "text": "تنبيه متسخمدينا الانبنبنبنيمذمذ"
   },
-  "disabled": false,
+  "disabled": true,
   "disabledMessage": "ايقاف",
   "versionCode": 46,
   "versionName": "46",
