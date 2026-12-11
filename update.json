@@ -1,10 +1,10 @@
 {
-  "updatedAt": "2026-12-11T02:24:41.202Z",
+  "updatedAt": "2026-12-11T02:25:23.360Z",
   "announcement": {
     "id": "1796955272103",
     "text": "هلو"
   },
-  "disabled": false,
+  "disabled": true,
   "disabledMessage": "تشغيل جميع",
   "versionCode": 450,
   "versionName": "478",
