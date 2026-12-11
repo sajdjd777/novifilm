@@ -1,11 +1,11 @@
 {
-  "updatedAt": "2026-12-11T02:14:54.091Z",
+  "updatedAt": "2026-12-11T02:15:36.921Z",
   "announcement": {
     "id": "1796955272103",
     "text": "هلو"
   },
   "disabled": true,
-  "disabledMessage": "ايقاف",
+  "disabledMessage": "ايقاف تشغيل",
   "versionCode": 450,
   "versionName": "478",
   "apkUrl": "https://github.com/sajdjd777/novifilm/releases/download/v46/NOVIFILM-46.apk",
