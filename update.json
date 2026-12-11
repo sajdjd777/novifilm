@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-11T01:36:18.847Z",
+  "updatedAt": "2026-12-11T01:40:50.006Z",
   "announcement": {
     "id": "1796951784038",
     "text": "تنبيه متسخمدينا الانبنبنبنيمذمذ"
   },
   "disabled": false,
   "disabledMessage": "ايقاف",
-  "versionCode": 48,
-  "versionName": "48",
+  "versionCode": 49,
+  "versionName": "49",
   "apkUrl": "https://github.com/sajdjd777/novifilm/releases/download/v46/NOVIFILM-46.apk",
-  "notes": "ننونت",
+  "notes": "للبب",
   "force": false
 }
