@@ -1,14 +1,14 @@
 {
-  "updatedAt": "2026-12-17T13:25:25.403Z",
+  "updatedAt": "2026-12-18T22:46:07.081Z",
   "announcement": {
     "id": "1797485424583",
     "text": "هلو"
   },
   "disabled": false,
   "disabledMessage": "تشغيل جميع",
-  "versionCode": 55,
-  "versionName": "55",
-  "apkUrl": "https://github.com/sajdjd777/novifilm/releases/download/v55/NOVIFILM-55.apk",
+  "versionCode": 56,
+  "versionName": "56",
+  "apkUrl": "https://github.com/sajdjd777/novifilm/releases/download/v56/NOVIFILM-56.apk",
   "notes": "new Data",
   "force": false
 }
